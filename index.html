@@ -142,6 +142,15 @@
     .footer-links a:hover{color:#a7d9d5}
     [hidden]{display:none!important}
     section[id]{scroll-margin-top:80px}
+    .shots{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:start}
+    .shot{margin:0}
+    .frame{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .frame-bar{display:flex;gap:6px;padding:10px 12px;background:#eef3f6;border-bottom:1px solid var(--line)}
+    .frame-bar i{width:9px;height:9px;border-radius:50%;background:#cfd9e0}
+    .frame img{display:block;width:100%;height:auto}
+    .shot figcaption{margin-top:10px;font-size:13px;color:var(--muted)}.shot figcaption b{color:var(--navy)}
+    .shots-side{display:grid;gap:20px}
+    .shots-note{margin-top:18px;font-size:12px;color:var(--muted)}
 
     .menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;place-items:center;color:var(--navy)}
     .menu-toggle svg{width:22px;height:22px}
@@ -188,7 +197,7 @@
     .sample-note{margin:14px 0 0;font-size:11px;color:#7a8b98}
     .wa-button{display:inline-flex;align-items:center;gap:8px}
     .wa-button svg{width:18px;height:18px;fill:currentColor}
-    @media(max-width:900px){.menu-toggle{display:grid}.nav-actions .button{display:none}.activity{grid-template-columns:1fr}.agent-tabs{display:flex;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}.agent-tabs button{width:auto;flex:none;scroll-snap-align:start}.control-bar{grid-template-columns:auto 1fr}.control-bar .tag{grid-column:1/-1;justify-self:start}}
+    @media(max-width:900px){.shots{grid-template-columns:1fr}.menu-toggle{display:grid}.nav-actions .button{display:none}.activity{grid-template-columns:1fr}.agent-tabs{display:flex;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}.agent-tabs button{width:auto;flex:none;scroll-snap-align:start}.control-bar{grid-template-columns:auto 1fr}.control-bar .tag{grid-column:1/-1;justify-self:start}}
     @media(max-width:600px){.stats{grid-template-columns:repeat(3,1fr);gap:6px}.stat b{font-size:20px}.feed li{grid-template-columns:44px 1fr}.feed .chip{grid-column:2;justify-self:start}.activity-panel{padding:18px}.panel-head{flex-direction:column}}
     @media(max-width:900px){.links{display:none}.hero-grid,.intro-grid,.security-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:35px}.grid-4,.roles{grid-template-columns:repeat(2,1fr)}.workflow{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:600px){.wrap{width:min(100% - 30px,1160px)}.nav{min-height:68px}.brand{min-width:120px}.brand img{width:155px;height:50px}.nav-actions .button{display:none}.hero{padding:55px 0 52px}.hero p{font-size:16px}.hero-card{padding:18px}.section{padding:62px 0}.grid-3,.grid-4,.roles,.workflow,.pricing{grid-template-columns:1fr}.timeline-row{grid-template-columns:1fr;gap:4px}.form{grid-template-columns:1fr;padding:18px}.field.full{grid-column:auto}.form small,.form .button,.notice{grid-column:auto}.footer-grid{align-items:flex-start;flex-direction:column}}
@@ -260,7 +269,20 @@
         </div>
       </div>
     </section>
-    <section class="section soft" id="plataforma">
+    <section class="section soft" id="producto">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker" data-i18n="shotsKicker"></span><h2 data-i18n="shotsTitle"></h2><p data-i18n="shotsCopy"></p></div>
+        <div class="shots">
+          <figure class="shot"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i></div><img src="assets/capturas/comparativo.jpg" width="1200" height="1093" loading="lazy" alt="Comparativo de seguro de vehículo con tres aseguradoras"></div><figcaption><b data-i18n="shotQuote"></b> <span data-i18n="shotQuoteCopy"></span></figcaption></figure>
+          <div class="shots-side">
+            <figure class="shot"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i></div><img src="assets/capturas/inicio.jpg" width="1200" height="655" loading="lazy" alt="Resumen de la correduría con cartera, vencidos, primas por remitir y comisiones"></div><figcaption><b data-i18n="shotHome"></b> <span data-i18n="shotHomeCopy"></span></figcaption></figure>
+            <figure class="shot"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i></div><img src="assets/capturas/cuentas.jpg" width="1200" height="700" loading="lazy" alt="Estados de cuenta por cliente y por póliza"></div><figcaption><b data-i18n="shotAccounts"></b> <span data-i18n="shotAccountsCopy"></span></figcaption></figure>
+          </div>
+        </div>
+        <p class="shots-note" data-i18n="shotsNote"></p>
+      </div>
+    </section>
+    <section class="section" id="plataforma">
       <div class="wrap">
         <div class="section-head"><span class="kicker" data-i18n="platformKicker"></span><h2 data-i18n="platformTitle"></h2><p data-i18n="platformCopy"></p></div>
         <div class="grid-3">
@@ -345,16 +367,6 @@
         </div>
       </div>
     </section>
-    <section class="section soft" id="recursos">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker" data-i18n="resourcesKicker"></span><h2 data-i18n="resourcesTitle"></h2><p data-i18n="resourcesCopy"></p></div>
-        <div class="grid-3">
-          <article class="feature"><div class="feature-icon">A</div><h3 data-i18n="resourceOne"></h3><p data-i18n="resourceOneCopy"></p></article>
-          <article class="feature"><div class="feature-icon">B</div><h3 data-i18n="resourceTwo"></h3><p data-i18n="resourceTwoCopy"></p></article>
-          <article class="feature"><div class="feature-icon">C</div><h3 data-i18n="resourceThree"></h3><p data-i18n="resourceThreeCopy"></p></article>
-        </div>
-      </div>
-    </section>
     <section class="section" id="contacto">
       <div class="wrap contact-grid">
         <div>
@@ -387,6 +399,16 @@
   <script>
     const copy = {
       es:{
+        shotsNote:"Correduría, clientes, aseguradoras y tarifas ficticios.",
+        shotAccountsCopy:"Pagado, pendiente y vencido por cliente y por póliza.",
+        shotAccounts:"Estados de cuenta.",
+        shotHomeCopy:"Cartera, vencidos, primas por remitir y comisiones; avisa cuando una prima pasa el plazo legal de remesa.",
+        shotHome:"Resumen del día.",
+        shotQuoteCopy:"Tres aseguradoras, misma cobertura fila por fila, ordenadas por precio y listas para enviar al cliente.",
+        shotQuote:"Comparativo de vehículo.",
+        shotsCopy:"Capturas del prototipo funcionando con una correduría de demostración.",
+        shotsTitle:"El panel del corredor, por dentro.",
+        shotsKicker:"Así se ve",
         live:"En vivo",
         chipEsc:"Escalado al titular",
         chipRun:"En curso",
@@ -440,6 +462,16 @@
         footerDescriptor:"Tecnología de gestión de seguros",footerStatus:"Tecnología para corredurías de seguros en República Dominicana.",footerPrivacy:"Privacidad",footerConfidentiality:"Confidencialidad",footerTerms:"Términos y uso"
       },
       en:{
+        shotsNote:"Brokerage, clients, insurers, and rates are fictitious.",
+        shotAccountsCopy:"Paid, pending, and overdue by client and by policy.",
+        shotAccounts:"Account statements.",
+        shotHomeCopy:"Portfolio, overdue items, premiums to remit, and commissions; flags premiums held past the legal remittance deadline.",
+        shotHome:"Daily summary.",
+        shotQuoteCopy:"Three insurers, the same coverage line by line, sorted by price and ready to send to the client.",
+        shotQuote:"Vehicle comparison.",
+        shotsCopy:"Screenshots of the working prototype with a demo brokerage.",
+        shotsTitle:"Inside the broker's panel.",
+        shotsKicker:"See it",
         live:"Live",
         chipEsc:"Escalated to principal",
         chipRun:"In progress",
