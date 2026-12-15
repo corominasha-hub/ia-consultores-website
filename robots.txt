@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://corominasha-hub.github.io/ia-consultores-website/sitemap.xml

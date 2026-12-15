@@ -14,9 +14,8 @@ Sitio bilingüe de presentación para la futura plataforma SaaS de gestión de s
 
 ## Pendientes de contenido
 
-- Confirmar los nueve agentes: hasta el momento se han nombrado siete perfiles operativos y se ha agregado un rol de control/escalamiento como concepto visual.
 - Acordar el alcance real del acceso técnico a los datos y respaldar cualquier promesa con arquitectura y evidencia.
-- Confirmar el canal receptor del formulario y el número destinado a WhatsApp.
+- Confirmar el número de WhatsApp que recibe el formulario (constante `WHATSAPP_NUMBER` en `index.html`).
 - Definir precio, alcance del piloto, condiciones de suscripción y política de soporte.
 - Validar los textos legales y las afirmaciones técnicas antes de publicación externa.
 
@@ -24,7 +23,10 @@ Sitio bilingüe de presentación para la futura plataforma SaaS de gestión de s
 
 - index.html: página principal con selector español/inglés.
 - legal.html: borradores bilingües de privacidad, confidencialidad y términos.
-- assets/logo.png: logotipo inicial proporcionado para la marca.
+- assets/logo.png: logotipo recortado y optimizado.
+- assets/favicon.png, assets/icon-180.png: íconos del sitio.
+- assets/og-image.png: imagen de vista previa al compartir (1200×630).
+- robots.txt, sitemap.xml: indexación.
 
 ## Despliegue
 

@@ -4,9 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081d34">
-  <meta name="description" content="IA Consultores diseña una plataforma de gestión de seguros con inteligencia artificial para corredores y corredurías.">
-  <title>IA Consultores | Tecnología para corredurías</title>
-  <link rel="icon" href="assets/logo.png">
+  <meta name="description" content="Plataforma de gestión de seguros con agentes de inteligencia artificial para corredores y corredurías de República Dominicana: clientes, pólizas, cotizaciones, renovaciones, cobros y reclamaciones.">
+  <title>IA Consultores | Gestión de seguros con agentes de IA para corredurías</title>
+  <link rel="canonical" href="https://corominasha-hub.github.io/ia-consultores-website/">
+  <link rel="alternate" hreflang="es" href="https://corominasha-hub.github.io/ia-consultores-website/">
+  <link rel="alternate" hreflang="en" href="https://corominasha-hub.github.io/ia-consultores-website/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://corominasha-hub.github.io/ia-consultores-website/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IA Consultores">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="IA Consultores | La operación de seguros, coordinada por agentes de IA">
+  <meta property="og:description" content="Plataforma de gestión para corredores y corredurías de República Dominicana: clientes, pólizas, cotizaciones, renovaciones, cobros y reclamaciones.">
+  <meta property="og:url" content="https://corominasha-hub.github.io/ia-consultores-website/">
+  <meta property="og:image" content="https://corominasha-hub.github.io/ia-consultores-website/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="IA Consultores: la operación de seguros, coordinada por agentes de IA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IA Consultores | La operación de seguros, coordinada por agentes de IA">
+  <meta name="twitter:description" content="Plataforma de gestión para corredores y corredurías de República Dominicana.">
+  <meta name="twitter:image" content="https://corominasha-hub.github.io/ia-consultores-website/assets/og-image.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"IA Consultores","url":"https://corominasha-hub.github.io/ia-consultores-website/","logo":"https://corominasha-hub.github.io/ia-consultores-website/assets/logo.png","description":"Tecnología de gestión de seguros con agentes de IA para corredores y corredurías.","telephone":"+1-809-540-6229","address":{"@type":"PostalAddress","streetAddress":"Avenida López de Vega núm. 33, Plaza Intercaribe, local 301","addressCountry":"DO"},"areaServed":"DO"}
+  </script>
   <style>
     :root{--navy:#081d34;--navy2:#103454;--teal:#0a9d96;--gold:#d7ad51;--ink:#14283b;--muted:#5d6e7c;--line:#dce5ea;--paper:#f5f8fa;--white:#fff;--radius:22px;--shadow:0 20px 60px rgba(7,29,52,.12)}
     *{box-sizing:border-box}
@@ -17,7 +40,7 @@
     .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(220,229,234,.8)}
     .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
     .brand{display:flex;align-items:center;min-width:180px;text-decoration:none}
-    .brand img{display:block;width:206px;height:62px;object-fit:cover;object-position:center 49%}
+    .brand img{display:block;width:190px;height:auto}
     .links{display:flex;align-items:center;gap:25px;font-size:14px;color:#44596b}
     .links a{text-decoration:none}.links a:hover{color:var(--teal)}
     .nav-actions{display:flex;align-items:center;gap:12px}
@@ -113,11 +136,60 @@
     .footer{background:#061629;color:#d1deea;padding:34px 0}
     .footer-grid{display:flex;align-items:center;justify-content:space-between;gap:22px}
     .footer-brand{display:flex;align-items:center;gap:11px}
-    .footer-brand img{width:145px;height:52px;object-fit:cover;object-position:center 49%;background:white;border-radius:5px}
+    .footer-brand img{width:150px;height:auto;background:white;border-radius:6px;padding:6px 8px}
     .footer p{font-size:12px;color:#9fb1c0;margin:8px 0 0}
     .footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a{font-size:12px;color:#d1deea;text-decoration:none}
     .footer-links a:hover{color:#a7d9d5}
     [hidden]{display:none!important}
+    section[id]{scroll-margin-top:80px}
+
+    .menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;place-items:center;color:var(--navy)}
+    .menu-toggle svg{width:22px;height:22px}
+    .mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+    .mobile-menu.open{display:block}
+    .mobile-menu nav{display:grid;padding:10px 0 18px}
+    .mobile-menu a{padding:13px 4px;text-decoration:none;color:var(--navy);font-weight:650;border-bottom:1px solid #eef3f6}
+    .mobile-menu .button{margin-top:14px;border-bottom:0;color:#fff}
+    .icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .roles{grid-template-columns:repeat(3,1fr)}
+    .role .num{width:42px;height:42px;border-radius:13px}
+    .control-bar{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin-top:14px;padding:20px 23px;border-radius:var(--radius);border:1px solid rgba(215,173,81,.35);background:rgba(215,173,81,.08)}
+    .control-bar .num{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:rgba(215,173,81,.18);color:#f0d48b}
+    .control-bar h3{margin:0 0 4px;font-size:15px;color:#fff}.control-bar p{margin:0;color:#c9d6e1;font-size:13px}
+    .control-bar .tag{white-space:nowrap}
+    .view-tabs{display:inline-flex;gap:4px;padding:5px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);margin-bottom:26px}
+    .view-tabs button{border:0;background:transparent;color:#c9d6e1;font:inherit;font-size:14px;font-weight:750;padding:10px 18px;border-radius:999px;cursor:pointer}
+    .view-tabs button[aria-selected="true"]{background:var(--teal);color:#fff}
+    .view-tabs button:focus-visible,.agent-tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+    .activity{display:grid;grid-template-columns:250px 1fr;gap:18px;align-items:start}
+    .agent-tabs{display:grid;gap:6px}
+    .agent-tabs button{display:flex;align-items:center;gap:11px;width:100%;text-align:left;border:1px solid rgba(255,255,255,.1);background:#113353;color:#d6e2ec;font:inherit;font-size:14px;font-weight:650;padding:10px 12px;border-radius:14px;cursor:pointer}
+    .agent-tabs button .icon{width:18px;height:18px;color:#91e1db;flex:none}
+    .agent-tabs button[aria-selected="true"]{background:#fff;color:var(--navy);border-color:#fff}
+    .agent-tabs button[aria-selected="true"] .icon{color:var(--teal)}
+    .agent-tabs .count{margin-left:auto;font-size:11px;font-weight:800;background:rgba(10,157,150,.2);color:#91e1db;border-radius:999px;padding:2px 8px}
+    .agent-tabs button[aria-selected="true"] .count{background:#e6f5f3;color:#087e78}
+    .activity-panel{background:#fff;color:var(--ink);border-radius:24px;padding:24px;min-height:100%}
+    .panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+    .panel-head h3{margin:0;font-size:19px;color:var(--navy)}.panel-head p{margin:4px 0 0;font-size:13px;color:var(--muted)}
+    .live{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;color:#087e78;white-space:nowrap}
+    .live:before{content:"";width:8px;height:8px;border-radius:50%;background:#2bb673;box-shadow:0 0 0 4px rgba(43,182,115,.15)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+    .stat{background:var(--paper);border-radius:14px;padding:12px 14px}
+    .stat b{display:block;font-size:24px;color:var(--navy);letter-spacing:-.02em}.stat span{font-size:12px;color:var(--muted)}
+    .feed{list-style:none;margin:0;padding:0;display:grid}
+    .feed li{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid #eef3f6}
+    .feed li:last-child{border-bottom:0}
+    .feed time{font-size:12px;font-weight:750;color:#7a8b98;padding-top:2px}
+    .feed .who{display:block;font-size:11px;font-weight:800;color:#087e78;text-transform:uppercase;letter-spacing:.06em}
+    .feed .what{font-size:14px;color:var(--ink)}
+    .chip{font-size:11px;font-weight:800;border-radius:999px;padding:4px 9px;white-space:nowrap}
+    .chip.done{background:#e3f6ec;color:#1d7a4c}.chip.run{background:#e6f1fb;color:#24639b}.chip.esc{background:#fff1d6;color:#8b5b00}
+    .sample-note{margin:14px 0 0;font-size:11px;color:#7a8b98}
+    .wa-button{display:inline-flex;align-items:center;gap:8px}
+    .wa-button svg{width:18px;height:18px;fill:currentColor}
+    @media(max-width:900px){.menu-toggle{display:grid}.nav-actions .button{display:none}.activity{grid-template-columns:1fr}.agent-tabs{display:flex;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}.agent-tabs button{width:auto;flex:none;scroll-snap-align:start}.control-bar{grid-template-columns:auto 1fr}.control-bar .tag{grid-column:1/-1;justify-self:start}}
+    @media(max-width:600px){.stats{grid-template-columns:repeat(3,1fr);gap:6px}.stat b{font-size:20px}.feed li{grid-template-columns:44px 1fr}.feed .chip{grid-column:2;justify-self:start}.activity-panel{padding:18px}.panel-head{flex-direction:column}}
     @media(max-width:900px){.links{display:none}.hero-grid,.intro-grid,.security-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:35px}.grid-4,.roles{grid-template-columns:repeat(2,1fr)}.workflow{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:600px){.wrap{width:min(100% - 30px,1160px)}.nav{min-height:68px}.brand{min-width:120px}.brand img{width:155px;height:50px}.nav-actions .button{display:none}.hero{padding:55px 0 52px}.hero p{font-size:16px}.hero-card{padding:18px}.section{padding:62px 0}.grid-3,.grid-4,.roles,.workflow,.pricing{grid-template-columns:1fr}.timeline-row{grid-template-columns:1fr;gap:4px}.form{grid-template-columns:1fr;padding:18px}.field.full{grid-column:auto}.form small,.form .button,.notice{grid-column:auto}.footer-grid{align-items:flex-start;flex-direction:column}}
   </style>
@@ -129,13 +201,25 @@
       <nav class="links" aria-label="Navegación principal">
         <a href="#plataforma"><span data-i18n="navPlatform"></span></a>
         <a href="#agentes"><span data-i18n="navAgents"></span></a>
+        <a href="#actividades" data-open-view="activity"><span data-i18n="navActivity"></span></a>
         <a href="#seguridad"><span data-i18n="navSecurity"></span></a>
         <a href="#contacto"><span data-i18n="navContact"></span></a>
       </nav>
       <div class="nav-actions">
         <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
         <a class="button primary" href="#contacto"><span data-i18n="navCta"></span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menú"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <nav class="wrap" aria-label="Menú móvil">
+        <a href="#plataforma"><span data-i18n="navPlatform"></span></a>
+        <a href="#agentes"><span data-i18n="navAgents"></span></a>
+        <a href="#actividades" data-open-view="activity"><span data-i18n="navActivity"></span></a>
+        <a href="#seguridad"><span data-i18n="navSecurity"></span></a>
+        <a href="#contacto"><span data-i18n="navContact"></span></a>
+        <a class="button primary" href="#contacto"><span data-i18n="navCta"></span></a>
+      </nav>
     </div>
   </header>
   <main>
@@ -157,10 +241,10 @@
             <span class="status" data-i18n="dashboardStatus"></span>
           </div>
           <div class="flow">
-            <div class="flow-row"><div class="flow-icon">01</div><div><b data-i18n="flowOne"></b><small data-i18n="flowOneSub"></small></div><span class="flow-tag" data-i18n="planned"></span></div>
-            <div class="flow-row"><div class="flow-icon">02</div><div><b data-i18n="flowTwo"></b><small data-i18n="flowTwoSub"></small></div><span class="flow-tag" data-i18n="planned"></span></div>
-            <div class="flow-row"><div class="flow-icon">03</div><div><b data-i18n="flowThree"></b><small data-i18n="flowThreeSub"></small></div><span class="flow-tag" data-i18n="planned"></span></div>
-            <div class="flow-row"><div class="flow-icon">04</div><div><b data-i18n="flowFour"></b><small data-i18n="flowFourSub"></small></div><span class="flow-tag" data-i18n="planned"></span></div>
+            <div class="flow-row"><div class="flow-icon">01</div><div><b data-i18n="flowOne"></b><small data-i18n="flowOneSub"></small></div><span class="flow-tag" data-i18n="flowOneTag"></span></div>
+            <div class="flow-row"><div class="flow-icon">02</div><div><b data-i18n="flowTwo"></b><small data-i18n="flowTwoSub"></small></div><span class="flow-tag" data-i18n="flowTwoTag"></span></div>
+            <div class="flow-row"><div class="flow-icon">03</div><div><b data-i18n="flowThree"></b><small data-i18n="flowThreeSub"></small></div><span class="flow-tag" data-i18n="flowThreeTag"></span></div>
+            <div class="flow-row"><div class="flow-icon">04</div><div><b data-i18n="flowFour"></b><small data-i18n="flowFourSub"></small></div><span class="flow-tag" data-i18n="flowFourTag"></span></div>
           </div>
         </div>
       </div>
@@ -180,32 +264,46 @@
       <div class="wrap">
         <div class="section-head"><span class="kicker" data-i18n="platformKicker"></span><h2 data-i18n="platformTitle"></h2><p data-i18n="platformCopy"></p></div>
         <div class="grid-3">
-          <article class="feature"><div class="feature-icon">01</div><h3 data-i18n="moduleClients"></h3><p data-i18n="moduleClientsCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">02</div><h3 data-i18n="modulePolicies"></h3><p data-i18n="modulePoliciesCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">03</div><h3 data-i18n="moduleQuotes"></h3><p data-i18n="moduleQuotesCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">04</div><h3 data-i18n="moduleRenewals"></h3><p data-i18n="moduleRenewalsCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">05</div><h3 data-i18n="moduleCollections"></h3><p data-i18n="moduleCollectionsCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">06</div><h3 data-i18n="moduleClaims"></h3><p data-i18n="moduleClaimsCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">07</div><h3 data-i18n="moduleCommissions"></h3><p data-i18n="moduleCommissionsCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">08</div><h3 data-i18n="moduleReports"></h3><p data-i18n="moduleReportsCopy"></p><em data-i18n="inDesign"></em></article>
-          <article class="feature"><div class="feature-icon">09</div><h3 data-i18n="moduleForms"></h3><p data-i18n="moduleFormsCopy"></p><em data-i18n="inDesign"></em></article>
+          <article class="feature"><div class="feature-icon">01</div><h3 data-i18n="moduleClients"></h3><p data-i18n="moduleClientsCopy"></p></article>
+          <article class="feature"><div class="feature-icon">02</div><h3 data-i18n="modulePolicies"></h3><p data-i18n="modulePoliciesCopy"></p></article>
+          <article class="feature"><div class="feature-icon">03</div><h3 data-i18n="moduleQuotes"></h3><p data-i18n="moduleQuotesCopy"></p></article>
+          <article class="feature"><div class="feature-icon">04</div><h3 data-i18n="moduleRenewals"></h3><p data-i18n="moduleRenewalsCopy"></p></article>
+          <article class="feature"><div class="feature-icon">05</div><h3 data-i18n="moduleCollections"></h3><p data-i18n="moduleCollectionsCopy"></p></article>
+          <article class="feature"><div class="feature-icon">06</div><h3 data-i18n="moduleClaims"></h3><p data-i18n="moduleClaimsCopy"></p></article>
+          <article class="feature"><div class="feature-icon">07</div><h3 data-i18n="moduleCommissions"></h3><p data-i18n="moduleCommissionsCopy"></p></article>
+          <article class="feature"><div class="feature-icon">08</div><h3 data-i18n="moduleReports"></h3><p data-i18n="moduleReportsCopy"></p></article>
+          <article class="feature"><div class="feature-icon">09</div><h3 data-i18n="moduleForms"></h3><p data-i18n="moduleFormsCopy"></p></article>
         </div>
       </div>
     </section>
     <section class="section dark" id="agentes">
       <div class="wrap">
         <div class="section-head"><span class="kicker" data-i18n="agentsKicker"></span><h2 data-i18n="agentsTitle"></h2><p data-i18n="agentsCopy"></p></div>
-        <div class="roles">
-          <article class="role"><div class="num">IA</div><h3 data-i18n="roleGeneral"></h3><p data-i18n="roleGeneralCopy"></p></article>
-          <article class="role"><div class="num">IA</div><h3 data-i18n="roleReception"></h3><p data-i18n="roleReceptionCopy"></p></article>
-          <article class="role"><div class="num">IA</div><h3 data-i18n="roleUnderwriting"></h3><p data-i18n="roleUnderwritingCopy"></p></article>
-          <article class="role"><div class="num">IA</div><h3 data-i18n="roleSales"></h3><p data-i18n="roleSalesCopy"></p></article>
-          <article class="role"><div class="num">IA</div><h3 data-i18n="roleCollections"></h3><p data-i18n="roleCollectionsCopy"></p></article>
-          <article class="role"><div class="num">IA</div><h3 data-i18n="roleClaims"></h3><p data-i18n="roleClaimsCopy"></p></article>
-          <article class="role"><div class="num">IA</div><h3 data-i18n="roleCompliance"></h3><p data-i18n="roleComplianceCopy"></p></article>
-          <article class="role"><div class="num">↗</div><h3 data-i18n="roleControl"></h3><p data-i18n="roleControlCopy"></p></article>
+        <div class="view-tabs" role="tablist" aria-label="Vista de agentes">
+          <button type="button" role="tab" id="tab-team" aria-controls="view-team" aria-selected="true" data-i18n="viewTeam"></button>
+          <button type="button" role="tab" id="tab-activity" aria-controls="actividades" aria-selected="false" tabindex="-1" data-i18n="viewActivity"></button>
         </div>
-        <div class="tagline"><span class="tag" data-i18n="tagTwentyFour"></span><span class="tag" data-i18n="tagTrace"></span><span class="tag" data-i18n="tagEscalate"></span></div>
+        <div id="view-team" role="tabpanel" aria-labelledby="tab-team">
+          <div class="roles">
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5l-5.5 5.2M12 11.5l5.5 5.2"/></svg></div><h3 data-i18n="roleGeneral"></h3><p data-i18n="roleGeneralCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v6H3z"/><path d="M3 13h5l1.5 3h5L16 13h5"/></svg></div><h3 data-i18n="roleReception"></h3><p data-i18n="roleReceptionCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 12l2 2 4-4M9 17h6"/></svg></div><h3 data-i18n="roleUnderwriting"></h3><p data-i18n="roleUnderwritingCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><h3 data-i18n="roleSales"></h3><p data-i18n="roleSalesCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></div><h3 data-i18n="roleIssuance"></h3><p data-i18n="roleIssuanceCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></div><h3 data-i18n="roleCollections"></h3><p data-i18n="roleCollectionsCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 20v-4h-4"/></svg></div><h3 data-i18n="rolePortfolio"></h3><p data-i18n="rolePortfolioCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M12 8v5M12 16h.01"/></svg></div><h3 data-i18n="roleClaims"></h3><p data-i18n="roleClaimsCopy"></p></article>
+            <article class="role"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg></div><h3 data-i18n="roleCompliance"></h3><p data-i18n="roleComplianceCopy"></p></article>
+          </div>
+          <div class="control-bar"><div class="num"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-3.5 3-6 7-6 1.4 0 2.6.3 3.6.8M15 18l2 2 4-4"/></svg></div><div><h3 data-i18n="roleControl"></h3><p data-i18n="roleControlCopy"></p></div><span class="tag" data-i18n="tagEscalate"></span></div>
+          <div class="tagline"><span class="tag" data-i18n="tagTwentyFour"></span><span class="tag" data-i18n="tagTrace"></span><span class="tag" data-i18n="tagHuman"></span></div>
+        </div>
+        <div id="actividades" role="tabpanel" aria-labelledby="tab-activity" hidden>
+          <div class="activity">
+            <div class="agent-tabs" role="tablist" aria-label="Agentes" aria-orientation="vertical" id="agentTabs"></div>
+            <div class="activity-panel" role="tabpanel" id="agentPanel" aria-live="polite"></div>
+          </div>
+        </div>
       </div>
     </section>
     <section class="section">
@@ -263,18 +361,19 @@
           <span class="kicker" data-i18n="contactKicker"></span><h2 data-i18n="contactTitle"></h2><p class="intro-copy" data-i18n="contactCopy"></p>
           <div class="contact-detail">
             <div class="contact-line"><div class="feature-icon">☎</div><div><b data-i18n="phoneLabel"></b><a href="tel:+18095406229">+1 (809) 540-6229</a></div></div>
+            <div class="contact-line"><div class="feature-icon"><svg style="width:18px;height:18px;fill:currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.2-.1z"/></svg></div><div><b>WhatsApp</b><a href="https://wa.me/18095406229" target="_blank" rel="noopener" id="waLink" data-i18n="waWrite"></a></div></div>
             <div class="contact-line"><div class="feature-icon">⌖</div><div><b data-i18n="addressLabel"></b><span data-i18n="address"></span></div></div>
           </div>
         </div>
         <form class="form" id="demoForm">
           <div class="field"><label for="name" data-i18n="formName"></label><input id="name" name="name" autocomplete="name" required></div>
           <div class="field"><label for="brokerage" data-i18n="formBrokerage"></label><input id="brokerage" name="brokerage" required></div>
-          <div class="field"><label for="email" data-i18n="formEmail"></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="email" data-i18n="formEmail"></label><input id="email" name="email" type="email" autocomplete="email"></div>
           <div class="field"><label for="users" data-i18n="formUsers"></label><select id="users" name="users"><option value="" data-i18n="formChoose"></option><option>1</option><option>2–5</option><option>6–15</option><option>16+</option></select></div>
           <div class="field full"><label for="message" data-i18n="formMessage"></label><textarea id="message" name="message"></textarea></div>
           <small data-i18n="formPreviewNote"></small>
           <div class="notice" id="formNotice" role="status" data-i18n="formNotice"></div>
-          <button class="button primary" type="submit"><span data-i18n="formSubmit"></span></button>
+          <button class="button primary wa-button" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.2-.1z"/></svg><span data-i18n="formSubmit"></span></button>
         </form>
       </div>
     </section>
@@ -288,64 +387,110 @@
   <script>
     const copy = {
       es:{
+        live:"En vivo",
+        chipEsc:"Escalado al titular",
+        chipRun:"En curso",
+        chipDone:"Completado",
+        statEsc:"Escaladas",
+        statRun:"En curso",
+        statDone:"Completadas",
+        activityAll:"Todos los agentes",
+        activitySample:"Datos ilustrativos de una correduría ficticia. Así verá el titular lo que hace cada agente.",
+        activityTitle:"Actividad de hoy",
+        waWrite:"Escríbenos por WhatsApp",
+        tagHuman:"Supervisión humana",
+        rolePortfolioCopy:"Vigila vencimientos, prepara las renovaciones con anticipación y detecta pólizas en riesgo de no renovarse.",
+        rolePortfolio:"Cartera y renovaciones",
+        roleIssuanceCopy:"Prepara la solicitud de emisión, verifica condiciones particulares y endosos, y archiva la póliza en el expediente.",
+        roleIssuance:"Emisión",
+        viewActivity:"Actividades",
+        viewTeam:"Equipo",
+        flowFourTag:"Emisión",
+        flowThreeTag:"Cobros",
+        flowTwoTag:"Suscripción",
+        flowOneTag:"Recepción",
+        navActivity:"Actividades",
         navPlatform:"La plataforma",navAgents:"Agentes IA",navSecurity:"Seguridad",navContact:"Contacto",navCta:"Solicitar demo",
         heroEyebrow:"Tecnología para corredurías · República Dominicana",heroTitle:"La operación de seguros, coordinada por inteligencia artificial.",
-        heroCopy:"IA Consultores está diseñando una plataforma de gestión de seguros para corredores individuales y equipos pequeños y medianos. Una operación conectada para clientes, pólizas, cotizaciones, renovaciones, cobros, comisiones y reclamaciones.",
-        heroCta:"Solicitar una demostración",heroExplore:"Explorar el sistema",heroNote:"Producto en etapa de concepto, diseño y prototipo. Las funciones se validarán en un piloto.",
-        dashboardTitle:"Vista de operación",dashboardSubtitle:"Flujo ilustrativo de una correduría",dashboardStatus:"Prototipo",
+        heroCopy:"IA Consultores desarrolla una plataforma de gestión de seguros para corredores individuales y equipos pequeños y medianos. Clientes, pólizas, cotizaciones, renovaciones, cobros, comisiones y reclamaciones en una sola operación, con agentes de IA que hacen el trabajo repetitivo.",
+        heroCta:"Solicitar una demostración",heroExplore:"Explorar el sistema",heroNote:"Programa piloto abierto para corredurías de República Dominicana.",
+        dashboardTitle:"Vista de operación",dashboardSubtitle:"Flujo ilustrativo de una correduría",dashboardStatus:"Vista previa",
         flowOne:"Solicitud del cliente",flowOneSub:"Captura y ficha 360",flowTwo:"Evaluación y cotización",flowTwoSub:"Productos y aseguradoras",flowThree:"Seguimiento y cobro",flowThreeSub:"Avisos y comprobantes",flowFour:"Póliza y servicio",flowFourSub:"Renovaciones y reclamaciones",planned:"Previsto",
-        problemKicker:"Un sistema para el trabajo real",problemTitle:"De tareas dispersas a una operación conectada.",problemCopy:"La plataforma busca reunir el expediente del cliente y el ciclo de servicio de su correduría en un solo espacio, con flujos de trabajo configurables y agentes de IA que ejecutan tareas según reglas definidas.",promise:"Más velocidad para atender, cotizar y dar seguimiento, con trazabilidad de las acciones.",
+        problemKicker:"Un sistema para el trabajo real",problemTitle:"De tareas dispersas a una operación conectada.",problemCopy:"La plataforma reúne el expediente del cliente y el ciclo de servicio de su correduría en un solo espacio, con flujos de trabajo configurables y agentes de IA que ejecutan tareas según reglas definidas.",promise:"Más velocidad para atender, cotizar y dar seguimiento, con trazabilidad de las acciones.",
         benefitOne:"Una ficha integral por cliente",benefitOneSub:"Pólizas, documentos, cotizaciones y actividad relacionados en un expediente.",benefitTwo:"Procesos guiados por rol",benefitTwoSub:"Cada flujo tiene responsabilidades, pasos y criterios configurables.",benefitThree:"Automatización con seguimiento",benefitThreeSub:"Recordatorios y tareas conectados con el estado del cliente y sus pólizas.",benefitFour:"Control para el corredor",benefitFourSub:"Reportes operativos para ventas, cobros y tareas pendientes.",
-        platformKicker:"Módulos previstos",platformTitle:"La gestión de la correduría, de punta a punta.",platformCopy:"El producto se está definiendo para cubrir la operación diaria de una correduría, con formularios genéricos y parámetros adaptables por empresa.",
+        platformKicker:"Módulos",platformTitle:"La gestión de la correduría, de punta a punta.",platformCopy:"Cubre la operación diaria de una correduría, con formularios y parámetros que cada empresa adapta a su forma de trabajar.",
         moduleClients:"Clientes y expediente 360",moduleClientsCopy:"Información de contacto, perfil, pólizas, documentos, cotizaciones e historial de gestión.",modulePolicies:"Pólizas y documentos",modulePoliciesCopy:"Registro por cliente, aseguradora, ramo, vigencia y documentación relacionada.",moduleQuotes:"Cotizaciones y comparativos",moduleQuotesCopy:"Registro de solicitudes, recopilación de datos y comparación de alternativas según las fuentes cargadas.",
         moduleRenewals:"Renovaciones y seguimiento",moduleRenewalsCopy:"Alertas, tareas y gestión del ciclo de renovación con visibilidad del estado.",moduleCollections:"Gestión de cobros",moduleCollectionsCopy:"Seguimiento de pagos, recordatorios por correo y WhatsApp y registro de comprobantes.",moduleClaims:"Reclamaciones",moduleClaimsCopy:"Apertura de expediente, listas de requisitos y seguimiento del caso por ramo y aseguradora.",
-        moduleCommissions:"Comisiones",moduleCommissionsCopy:"Registro y reportes de comisiones generadas y pendientes de cobro.",moduleReports:"Reportería de operación",moduleReportsCopy:"Reportes previstos de ventas, cobros y tareas por realizar.",moduleForms:"Formularios configurables",moduleFormsCopy:"Plantillas y formularios genéricos que cada correduría podrá parametrizar.",inDesign:"En diseño",
-        agentsKicker:"Asistentes especializados",agentsTitle:"Un equipo digital que acompaña cada etapa.",agentsCopy:"La visión del producto es coordinar agentes de IA por función, con disponibilidad continua para tareas ordinarias, bitácora y escalamiento de excepciones a una persona autorizada.",
-        roleGeneral:"Agente general",roleGeneralCopy:"Coordina los flujos, supervisa el estado y deriva los casos al rol correspondiente.",roleReception:"Recepción",roleReceptionCopy:"Recoge la solicitud, clasifica la necesidad y organiza los datos iniciales del cliente.",roleUnderwriting:"Suscripción",roleUnderwritingCopy:"Organiza los requisitos y compara opciones con base en información aprobada por la correduría.",roleSales:"Ventas",roleSalesCopy:"Presenta alternativas, explica diferencias y facilita el seguimiento comercial.",roleCollections:"Cobros",roleCollectionsCopy:"Prepara recordatorios, registra comprobantes y organiza las gestiones pendientes.",roleClaims:"Reclamaciones",roleClaimsCopy:"Guía la recopilación de requisitos y mantiene el expediente actualizado.",roleCompliance:"Cumplimiento",roleComplianceCopy:"Apoya las revisiones, alertas y reportes que configure cada correduría.",roleControl:"Control y escalamiento",roleControlCopy:"Registra decisiones y deriva las excepciones que superen umbrales aprobados.",
-        tagTwentyFour:"Visión: disponibilidad continua",tagTrace:"Bitácora de actividad",tagEscalate:"Escalamiento configurable",
-        workflowKicker:"Cómo está concebido",workflowTitle:"La IA gestiona el flujo; el corredor conserva el control.",workflowCopy:"Las automatizaciones se configurarán por correduría. Los límites de decisión, las fuentes y las aprobaciones se definirán antes del piloto.",
+        moduleCommissions:"Comisiones",moduleCommissionsCopy:"Registro y reportes de comisiones generadas y pendientes de cobro.",moduleReports:"Reportería de operación",moduleReportsCopy:"Reportes de ventas, cobros, cartera y tareas por realizar.",moduleForms:"Formularios configurables",moduleFormsCopy:"Plantillas y formularios genéricos que cada correduría podrá parametrizar.",inDesign:"En diseño",
+        agentsKicker:"Asistentes especializados",agentsTitle:"Un equipo digital que acompaña cada etapa.",agentsCopy:"Nueve agentes de IA, uno por función, trabajan a toda hora en las tareas ordinarias. Cada acción queda en la bitácora y las excepciones pasan al titular de la correduría para su aprobación.",
+        roleGeneral:"Gerente",roleGeneralCopy:"Coordina los flujos, supervisa el estado de cada caso y lo deriva al agente correspondiente.",roleReception:"Recepción",roleReceptionCopy:"Recoge la solicitud, clasifica la necesidad y organiza los datos iniciales del cliente.",roleUnderwriting:"Suscripción",roleUnderwritingCopy:"Organiza los requisitos y compara opciones con base en información aprobada por la correduría.",roleSales:"Ventas",roleSalesCopy:"Presenta alternativas, explica diferencias y facilita el seguimiento comercial.",roleCollections:"Cobros",roleCollectionsCopy:"Prepara recordatorios, registra comprobantes y organiza las gestiones pendientes.",roleClaims:"Reclamaciones",roleClaimsCopy:"Guía la recopilación de requisitos y mantiene el expediente actualizado.",roleCompliance:"Cumplimiento",roleComplianceCopy:"Apoya la debida diligencia del cliente, las alertas de prevención de lavado y los reportes que configure cada correduría.",roleControl:"Bandeja de aprobaciones",roleControlCopy:"Lo que supera los límites aprobados no se ejecuta solo: llega al titular de la correduría, que aprueba o corrige, y queda registrado.",
+        tagTwentyFour:"Disponibles 24/7",tagTrace:"Bitácora de actividad",tagEscalate:"El corredor decide",
+        workflowKicker:"Cómo está concebido",workflowTitle:"La IA gestiona el flujo; el corredor conserva el control.",workflowCopy:"Cada correduría define sus automatizaciones, límites de decisión, fuentes y aprobaciones.",
         stepOne:"Recibe",stepOneCopy:"La solicitud entra desde los canales y se relaciona con el expediente del cliente.",stepTwo:"Organiza",stepTwoCopy:"El sistema recoge datos y documentos según formularios, productos y plantillas configurados.",stepThree:"Gestiona",stepThreeCopy:"Los agentes preparan cotizaciones, mensajes, tareas y seguimientos según las reglas habilitadas.",stepFour:"Registra",stepFourCopy:"La actividad queda vinculada al cliente y la póliza, con alertas y reportes para el equipo.",
-        securityKicker:"Privacidad y arquitectura",securityTitle:"La confianza se diseña desde el inicio.",securityCopy:"El producto contempla espacios separados por correduría, accesos por usuario y controles configurables. Las medidas concretas se documentarán y validarán antes del piloto.",
-        privacyTitle:"Datos y confidencialidad",privacyCopy:"La visión del producto es mantener segregada la información de cada correduría y limitar su acceso según roles. El tratamiento de datos personales se definirá en contratos y políticas revisados para la operación en República Dominicana.",privacyNote:"La plataforma está en diseño. No se afirma que exista hoy una arquitectura de acceso cero ni que el equipo técnico no pueda acceder a datos. Esas garantías requieren diseño y verificación.",
-        integrationsTitle:"Integraciones y canales",integrationsCopy:"La primera etapa contempla plantillas de carga, plantillas de correo y formularios configurables. Se proyectan flujos con WhatsApp/Meta y la posibilidad de integraciones API en etapas posteriores.",integrationsNote:"Las integraciones con aseguradoras por API no forman parte del alcance inicial confirmado. La disponibilidad dependerá de autorizaciones y capacidades técnicas de cada compañía.",
+        securityKicker:"Privacidad y arquitectura",securityTitle:"La confianza se diseña desde el inicio.",securityCopy:"Espacios separados por correduría, accesos por usuario y controles configurables. Las medidas concretas se documentan y validan con cada correduría.",
+        privacyTitle:"Datos y confidencialidad",privacyCopy:"La información de cada correduría se mantiene segregada y su acceso se limita según roles. El tratamiento de datos personales se rige por contratos y políticas revisados para la operación en República Dominicana.",privacyNote:"Las garantías técnicas de acceso y confidencialidad se documentarán y verificarán con cada correduría antes del piloto.",
+        integrationsTitle:"Integraciones y canales",integrationsCopy:"La primera etapa incluye plantillas de carga, plantillas de correo y formularios configurables. Luego se suman flujos con WhatsApp/Meta e integraciones API.",integrationsNote:"Las integraciones con aseguradoras por API no forman parte del alcance inicial confirmado. La disponibilidad dependerá de autorizaciones y capacidades técnicas de cada compañía.",
         roadmapKicker:"Camino al mercado",roadmapTitle:"De prototipo a piloto, con alcance verificable.",roadmapCopy:"IA Consultores se encuentra en fase de concepto, diseño y prototipo. La siguiente meta es preparar una versión piloto con corredurías pequeñas y medianas en República Dominicana.",
         phaseNow:"Ahora",phaseNowCopy:"Definición del producto, procesos, formularios y prototipo.",phasePilot:"Piloto",phasePilotCopy:"Validación guiada con una correduría y datos de prueba acordados.",phaseExpand:"Después",phaseExpandCopy:"Planes de suscripción, migración y funciones adicionales según resultados del piloto.",
-        pricingKicker:"Modelo comercial previsto",pricingTitle:"Planes que se ajusten al tamaño de la correduría.",pricingCopy:"La estructura de precios aún está por definir. Se evalúa una suscripción mensual o anual que considere tamaño de la empresa, número de usuarios y volumen de operación.",
-        planStart:"Estructura por definir",planSmall:"Corredor individual",planSmallCopy:"Para profesionales que necesitan ordenar cartera y servicio al cliente.",planSmallOne:"Acceso según usuarios contratados",planSmallTwo:"Volumen de operación acordado",planSmallThree:"Acompañamiento de configuración disponible",planPilot:"Piloto guiado",planMedium:"Correduría con equipo",planMediumCopy:"Para equipos que necesitan coordinar ventas y operación.",planMediumOne:"Configuración de flujos y roles",planMediumTwo:"Apoyo en migración y capacitación",planMediumThree:"Alcance y precio definidos con la firma",
-        resourcesKicker:"Conocimiento para corredores",resourcesTitle:"Recursos para sacar más provecho al sistema.",resourcesCopy:"Se prevé crear una biblioteca de guías, videos y materiales prácticos conforme el producto y el piloto tomen forma.",resourceOne:"Guías de operación",resourceOneCopy:"Cómo organizar expedientes, tareas y renovaciones desde un flujo común.",resourceTwo:"Demostraciones",resourceTwoCopy:"Videos cortos para conocer módulos y procesos del prototipo.",resourceThree:"Novedades del producto",resourceThreeCopy:"Avances, aprendizajes del piloto y nuevas funciones cuando estén confirmadas.",
-        contactKicker:"Hablemos",contactTitle:"Solicita una demostración guiada.",contactCopy:"Cuéntanos sobre tu correduría y el flujo que más te interesa mejorar. El formulario de esta vista previa todavía no transmite ni guarda datos.",phoneLabel:"Teléfono",addressLabel:"Dirección",address:"Avenida López de Vega núm. 33, Plaza Intercaribe, local 301, República Dominicana.",
-        formName:"Tu nombre",formBrokerage:"Nombre de la correduría",formEmail:"Correo electrónico",formUsers:"Tamaño del equipo",formChoose:"Selecciona una opción",formMessage:"¿Qué te gustaría conocer?",formPreviewNote:"Prototipo de formulario: no ingreses información de clientes ni datos confidenciales.",formSubmit:"Solicitar contacto",formNotice:"Este formulario es solo una vista previa y no envía información. Para conversar sobre el proyecto, llama al +1 (809) 540-6229.",
-        footerDescriptor:"Tecnología de gestión de seguros",footerStatus:"Sitio de presentación del producto en desarrollo.",footerPrivacy:"Privacidad",footerConfidentiality:"Confidencialidad",footerTerms:"Términos y uso"
+        pricingKicker:"Modelo comercial",pricingTitle:"Planes que se ajusten al tamaño de la correduría.",pricingCopy:"Suscripción mensual o anual según el tamaño de la empresa, el número de usuarios y el volumen de operación.",
+        planStart:"A la medida",planSmall:"Corredor individual",planSmallCopy:"Para profesionales que necesitan ordenar cartera y servicio al cliente.",planSmallOne:"Acceso según usuarios contratados",planSmallTwo:"Volumen de operación acordado",planSmallThree:"Acompañamiento de configuración disponible",planPilot:"Piloto guiado",planMedium:"Correduría con equipo",planMediumCopy:"Para equipos que necesitan coordinar ventas y operación.",planMediumOne:"Configuración de flujos y roles",planMediumTwo:"Apoyo en migración y capacitación",planMediumThree:"Alcance y precio definidos con la firma",
+        resourcesKicker:"Conocimiento para corredores",resourcesTitle:"Recursos para sacar más provecho al sistema.",resourcesCopy:"Guías, videos y materiales prácticos para el corredor y su equipo, que crecen con el piloto.",resourceOne:"Guías de operación",resourceOneCopy:"Cómo organizar expedientes, tareas y renovaciones desde un flujo común.",resourceTwo:"Demostraciones",resourceTwoCopy:"Videos cortos para conocer módulos y procesos del prototipo.",resourceThree:"Novedades del producto",resourceThreeCopy:"Avances, aprendizajes del piloto y nuevas funciones cuando estén confirmadas.",
+        contactKicker:"Hablemos",contactTitle:"Solicita una demostración guiada.",contactCopy:"Cuéntanos sobre tu correduría y el flujo que más te interesa mejorar. Al enviar, se abre WhatsApp con tu mensaje listo.",phoneLabel:"Teléfono",addressLabel:"Dirección",address:"Avenida López de Vega núm. 33, Plaza Intercaribe, local 301, República Dominicana.",
+        formName:"Tu nombre",formBrokerage:"Nombre de la correduría",formEmail:"Correo electrónico (opcional)",formUsers:"Tamaño del equipo",formChoose:"Selecciona una opción",formMessage:"¿Qué te gustaría conocer?",formPreviewNote:"No incluyas datos de tus clientes en este mensaje.",formSubmit:"Enviar por WhatsApp",formNotice:"Abrimos WhatsApp con tu mensaje. Si no se abrió, escríbenos al +1 (809) 540-6229.",
+        footerDescriptor:"Tecnología de gestión de seguros",footerStatus:"Tecnología para corredurías de seguros en República Dominicana.",footerPrivacy:"Privacidad",footerConfidentiality:"Confidencialidad",footerTerms:"Términos y uso"
       },
       en:{
+        live:"Live",
+        chipEsc:"Escalated to principal",
+        chipRun:"In progress",
+        chipDone:"Done",
+        statEsc:"Escalated",
+        statRun:"In progress",
+        statDone:"Completed",
+        activityAll:"All agents",
+        activitySample:"Illustrative data from a fictitious brokerage. This is how the principal sees what each agent does.",
+        activityTitle:"Today's activity",
+        waWrite:"Message us on WhatsApp",
+        tagHuman:"Human oversight",
+        rolePortfolioCopy:"Watches expirations, prepares renewals early, and flags policies at risk of not renewing.",
+        rolePortfolio:"Portfolio and renewals",
+        roleIssuanceCopy:"Prepares the issuance request, checks policy conditions and endorsements, and files the policy.",
+        roleIssuance:"Issuance",
+        viewActivity:"Activity",
+        viewTeam:"Team",
+        flowFourTag:"Issuance",
+        flowThreeTag:"Collections",
+        flowTwoTag:"Underwriting",
+        flowOneTag:"Intake",
+        navActivity:"Activity",
         navPlatform:"The platform",navAgents:"AI agents",navSecurity:"Security",navContact:"Contact",navCta:"Request a demo",
         heroEyebrow:"Technology for brokerages · Dominican Republic",heroTitle:"Insurance operations, coordinated by artificial intelligence.",
-        heroCopy:"IA Consultores is designing an insurance management platform for individual brokers and small to midsize teams. One connected operation for clients, policies, quotes, renewals, collections, commissions, and claims.",
-        heroCta:"Request a guided demo",heroExplore:"Explore the system",heroNote:"Product at the concept, design, and prototype stage. Features will be validated through a pilot.",
-        dashboardTitle:"Operations view",dashboardSubtitle:"Illustrative brokerage workflow",dashboardStatus:"Prototype",
+        heroCopy:"IA Consultores builds an insurance management platform for individual brokers and small to midsize teams. Clients, policies, quotes, renewals, collections, commissions, and claims in one operation, with AI agents doing the repetitive work.",
+        heroCta:"Request a guided demo",heroExplore:"Explore the system",heroNote:"Pilot program open to brokerages in the Dominican Republic.",
+        dashboardTitle:"Operations view",dashboardSubtitle:"Illustrative brokerage workflow",dashboardStatus:"Preview",
         flowOne:"Client request",flowOneSub:"Intake and 360 profile",flowTwo:"Assessment and quote",flowTwoSub:"Products and insurers",flowThree:"Follow-up and collection",flowThreeSub:"Reminders and receipts",flowFour:"Policy and service",flowFourSub:"Renewals and claims",planned:"Planned",
-        problemKicker:"A system for real work",problemTitle:"From scattered tasks to connected operations.",problemCopy:"The platform aims to bring a brokerage's client file and service lifecycle into one workspace, with configurable workflows and AI agents that carry out tasks under defined rules.",promise:"More speed in service, quoting, and follow-up, with traceable actions.",
+        problemKicker:"A system for real work",problemTitle:"From scattered tasks to connected operations.",problemCopy:"The platform brings a brokerage's client file and service lifecycle into one workspace, with configurable workflows and AI agents that carry out tasks under defined rules.",promise:"More speed in service, quoting, and follow-up, with traceable actions.",
         benefitOne:"One complete client profile",benefitOneSub:"Policies, documents, quotes, and activity connected in one file.",benefitTwo:"Role-based workflows",benefitTwoSub:"Each workflow has configurable responsibilities, steps, and criteria.",benefitThree:"Automation with follow-up",benefitThreeSub:"Reminders and tasks tied to client and policy status.",benefitFour:"Control for the broker",benefitFourSub:"Operational reports for sales, collections, and pending tasks.",
-        platformKicker:"Planned modules",platformTitle:"Brokerage management, end to end.",platformCopy:"The product is being defined to support a brokerage's daily operations, with standard forms and settings that each firm can adapt.",
+        platformKicker:"Modules",platformTitle:"Brokerage management, end to end.",platformCopy:"Covers a brokerage's daily operations, with forms and settings each firm adapts to the way it works.",
         moduleClients:"Clients and 360 file",moduleClientsCopy:"Contact information, profile, policies, documents, quotes, and management history.",modulePolicies:"Policies and documents",modulePoliciesCopy:"Records by client, insurer, line, term, and related documentation.",moduleQuotes:"Quotes and comparisons",moduleQuotesCopy:"Request records, data collection, and comparison of options based on approved sources.",
         moduleRenewals:"Renewals and follow-up",moduleRenewalsCopy:"Alerts, tasks, and renewal lifecycle management with visible status.",moduleCollections:"Collections management",moduleCollectionsCopy:"Payment follow-up, email and WhatsApp reminders, and receipt records.",moduleClaims:"Claims",moduleClaimsCopy:"Case intake, requirement lists, and claim follow-up by line and insurer.",
-        moduleCommissions:"Commissions",moduleCommissionsCopy:"Records and reports of commissions generated and awaiting collection.",moduleReports:"Operations reporting",moduleReportsCopy:"Planned reports for sales, collections, and tasks to complete.",moduleForms:"Configurable forms",moduleFormsCopy:"Standard templates and forms that each brokerage can configure.",inDesign:"In design",
-        agentsKicker:"Specialized assistants",agentsTitle:"A digital team supporting every stage.",agentsCopy:"The product vision is to coordinate role-based AI agents, continuously available for routine tasks, with an activity log and exception escalation to an authorized person.",
-        roleGeneral:"General agent",roleGeneralCopy:"Coordinates workflows, monitors status, and routes cases to the right role.",roleReception:"Intake",roleReceptionCopy:"Captures requests, classifies needs, and organizes initial client information.",roleUnderwriting:"Underwriting",roleUnderwritingCopy:"Organizes requirements and compares options based on brokerage-approved information.",roleSales:"Sales",roleSalesCopy:"Presents options, explains differences, and supports commercial follow-up.",roleCollections:"Collections",roleCollectionsCopy:"Prepares reminders, records payment evidence, and organizes outstanding work.",roleClaims:"Claims",roleClaimsCopy:"Guides requirement collection and keeps the case file current.",roleCompliance:"Compliance",roleComplianceCopy:"Supports reviews, alerts, and reports configured by each brokerage.",roleControl:"Control and escalation",roleControlCopy:"Records decisions and routes exceptions that exceed approved thresholds.",
-        tagTwentyFour:"Vision: continuous availability",tagTrace:"Activity log",tagEscalate:"Configurable escalation",
-        workflowKicker:"How it is designed",workflowTitle:"AI manages the workflow; the broker retains control.",workflowCopy:"Automations will be configured by brokerage. Decision limits, sources, and approvals will be set before the pilot.",
+        moduleCommissions:"Commissions",moduleCommissionsCopy:"Records and reports of commissions generated and awaiting collection.",moduleReports:"Operations reporting",moduleReportsCopy:"Reports for sales, collections, portfolio, and tasks to complete.",moduleForms:"Configurable forms",moduleFormsCopy:"Standard templates and forms that each brokerage can configure.",inDesign:"In design",
+        agentsKicker:"Specialized assistants",agentsTitle:"A digital team supporting every stage.",agentsCopy:"Nine AI agents, one per function, handle routine work around the clock. Every action is logged, and exceptions go to the brokerage principal for approval.",
+        roleGeneral:"Manager",roleGeneralCopy:"Coordinates workflows, monitors each case, and routes it to the right agent.",roleReception:"Intake",roleReceptionCopy:"Captures requests, classifies needs, and organizes initial client information.",roleUnderwriting:"Underwriting",roleUnderwritingCopy:"Organizes requirements and compares options based on brokerage-approved information.",roleSales:"Sales",roleSalesCopy:"Presents options, explains differences, and supports commercial follow-up.",roleCollections:"Collections",roleCollectionsCopy:"Prepares reminders, records payment evidence, and organizes outstanding work.",roleClaims:"Claims",roleClaimsCopy:"Guides requirement collection and keeps the case file current.",roleCompliance:"Compliance",roleComplianceCopy:"Supports customer due diligence, anti-money-laundering alerts, and the reports each brokerage configures.",roleControl:"Approvals inbox",roleControlCopy:"Anything beyond approved limits does not run on its own: it goes to the brokerage principal, who approves or corrects it, and it is logged.",
+        tagTwentyFour:"Available 24/7",tagTrace:"Activity log",tagEscalate:"The broker decides",
+        workflowKicker:"How it is designed",workflowTitle:"AI manages the workflow; the broker retains control.",workflowCopy:"Each brokerage sets its own automations, decision limits, sources, and approvals.",
         stepOne:"Receive",stepOneCopy:"Requests arrive through channels and are linked to the client's file.",stepTwo:"Organize",stepTwoCopy:"The system gathers data and documents based on configured forms, products, and templates.",stepThree:"Manage",stepThreeCopy:"Agents prepare quotes, messages, tasks, and follow-ups under enabled rules.",stepFour:"Record",stepFourCopy:"Activity is linked to the client and policy, with alerts and reports for the team.",
-        securityKicker:"Privacy and architecture",securityTitle:"Trust is designed from the start.",securityCopy:"The product plans separate workspaces for each brokerage, user-level access, and configurable controls. Specific measures will be documented and validated before the pilot.",
-        privacyTitle:"Data and confidentiality",privacyCopy:"The product vision is to keep each brokerage's information segregated and restrict access by role. Personal data handling will be defined in contracts and policies reviewed for operation in the Dominican Republic.",privacyNote:"The platform is in design. We do not claim that zero-access architecture exists today or that technical staff cannot access data. Those guarantees require design and verification.",
-        integrationsTitle:"Integrations and channels",integrationsCopy:"The first phase plans data templates, email templates, and configurable forms. WhatsApp/Meta workflows and possible API integrations are planned for later phases.",integrationsNote:"Insurer API integrations are not part of the confirmed initial scope. Availability will depend on each company's authorization and technical capabilities.",
+        securityKicker:"Privacy and architecture",securityTitle:"Trust is designed from the start.",securityCopy:"Separate workspaces for each brokerage, user-level access, and configurable controls. Specific measures are documented and validated with each brokerage.",
+        privacyTitle:"Data and confidentiality",privacyCopy:"Each brokerage's information is kept segregated and access is restricted by role. Personal data handling is governed by contracts and policies reviewed for operation in the Dominican Republic.",privacyNote:"Technical access and confidentiality guarantees will be documented and verified with each brokerage before the pilot.",
+        integrationsTitle:"Integrations and channels",integrationsCopy:"The first phase includes data templates, email templates, and configurable forms. WhatsApp/Meta workflows and API integrations follow.",integrationsNote:"Insurer API integrations are not part of the confirmed initial scope. Availability will depend on each company's authorization and technical capabilities.",
         roadmapKicker:"Path to market",roadmapTitle:"From prototype to pilot, with a verifiable scope.",roadmapCopy:"IA Consultores is at the concept, design, and prototype stage. The next goal is to prepare a pilot version with small and midsize brokerages in the Dominican Republic.",
         phaseNow:"Now",phaseNowCopy:"Product definition, workflows, forms, and prototype.",phasePilot:"Pilot",phasePilotCopy:"Guided validation with a brokerage and agreed test data.",phaseExpand:"Next",phaseExpandCopy:"Subscription plans, migration, and additional features based on pilot results.",
-        pricingKicker:"Planned business model",pricingTitle:"Plans that fit the size of each brokerage.",pricingCopy:"Pricing is still being defined. The company is evaluating monthly or annual subscriptions based on firm size, number of users, and operational volume.",
-        planStart:"Structure to be defined",planSmall:"Individual broker",planSmallCopy:"For professionals who need to organize their portfolio and client service.",planSmallOne:"Access based on contracted users",planSmallTwo:"Agreed operational volume",planSmallThree:"Configuration support available",planPilot:"Guided pilot",planMedium:"Brokerage with a team",planMediumCopy:"For teams coordinating sales and operations.",planMediumOne:"Workflow and role configuration",planMediumTwo:"Migration and training support",planMediumThree:"Scope and price agreed with the firm",
-        resourcesKicker:"Knowledge for brokers",resourcesTitle:"Resources to get more from the system.",resourcesCopy:"A library of guides, videos, and practical materials is planned as the product and pilot develop.",resourceOne:"Operating guides",resourceOneCopy:"Organizing client files, tasks, and renewals in one workflow.",resourceTwo:"Demonstrations",resourceTwoCopy:"Short videos showing prototype modules and processes.",resourceThree:"Product updates",resourceThreeCopy:"Progress, pilot learnings, and new features once confirmed.",
-        contactKicker:"Let's talk",contactTitle:"Request a guided demonstration.",contactCopy:"Tell us about your brokerage and the workflow you would most like to improve. This preview form does not yet transmit or store information.",phoneLabel:"Phone",addressLabel:"Address",address:"33 Avenida López de Vega, Plaza Intercaribe, Suite 301, Dominican Republic.",
-        formName:"Your name",formBrokerage:"Brokerage name",formEmail:"Email address",formUsers:"Team size",formChoose:"Choose an option",formMessage:"What would you like to explore?",formPreviewNote:"Form prototype: do not enter client information or confidential data.",formSubmit:"Request a call",formNotice:"This form is preview-only and does not send information. To discuss the project, call +1 (809) 540-6229.",
-        footerDescriptor:"Insurance management technology",footerStatus:"Presentation site for a product in development.",footerPrivacy:"Privacy",footerConfidentiality:"Confidentiality",footerTerms:"Terms of use"
+        pricingKicker:"Business model",pricingTitle:"Plans that fit the size of each brokerage.",pricingCopy:"Monthly or annual subscription based on firm size, number of users, and operational volume.",
+        planStart:"Tailored",planSmall:"Individual broker",planSmallCopy:"For professionals who need to organize their portfolio and client service.",planSmallOne:"Access based on contracted users",planSmallTwo:"Agreed operational volume",planSmallThree:"Configuration support available",planPilot:"Guided pilot",planMedium:"Brokerage with a team",planMediumCopy:"For teams coordinating sales and operations.",planMediumOne:"Workflow and role configuration",planMediumTwo:"Migration and training support",planMediumThree:"Scope and price agreed with the firm",
+        resourcesKicker:"Knowledge for brokers",resourcesTitle:"Resources to get more from the system.",resourcesCopy:"Guides, videos, and practical materials for brokers and their teams, growing with the pilot.",resourceOne:"Operating guides",resourceOneCopy:"Organizing client files, tasks, and renewals in one workflow.",resourceTwo:"Demonstrations",resourceTwoCopy:"Short videos showing prototype modules and processes.",resourceThree:"Product updates",resourceThreeCopy:"Progress, pilot learnings, and new features once confirmed.",
+        contactKicker:"Let's talk",contactTitle:"Request a guided demonstration.",contactCopy:"Tell us about your brokerage and the workflow you would most like to improve. Sending opens WhatsApp with your message ready.",phoneLabel:"Phone",addressLabel:"Address",address:"33 Avenida López de Vega, Plaza Intercaribe, Suite 301, Dominican Republic.",
+        formName:"Your name",formBrokerage:"Brokerage name",formEmail:"Email address (optional)",formUsers:"Team size",formChoose:"Choose an option",formMessage:"What would you like to explore?",formPreviewNote:"Do not include client data in this message.",formSubmit:"Send via WhatsApp",formNotice:"We opened WhatsApp with your message. If it did not open, write to +1 (809) 540-6229.",
+        footerDescriptor:"Insurance management technology",footerStatus:"Technology for insurance brokerages in the Dominican Republic.",footerPrivacy:"Privacy",footerConfidentiality:"Confidentiality",footerTerms:"Terms of use"
       }
     };
     let current = "es";
@@ -360,16 +505,84 @@
       document.getElementById("langToggle").setAttribute("aria-label", lang === "es" ? "Switch to English" : "Cambiar a español");
       document.getElementById("formNotice").style.display = "none";
       localStorage.setItem("ia-consultores-lang", lang);
+      if (typeof renderActivity === "function") renderActivity();
     }
     document.getElementById("langToggle").addEventListener("click", function(){setLanguage(current === "es" ? "en" : "es");});
+    // Número que recibe las solicitudes del formulario (solo dígitos, con código de país).
+    const WHATSAPP_NUMBER = "18095406229";
     document.getElementById("demoForm").addEventListener("submit", function(event) {
       event.preventDefault();
+      const f=event.target, v=function(n){return (f.elements[n].value||"").trim();};
+      const L=current==="es"
+        ?["Hola, quiero solicitar una demostración de IA Consultores.","Nombre","Correduría","Correo","Tamaño del equipo","Me interesa"]
+        :["Hello, I would like to request an IA Consultores demo.","Name","Brokerage","Email","Team size","Interested in"];
+      const lines=[L[0],"",L[1]+": "+v("name"),L[2]+": "+v("brokerage")];
+      if(v("email"))lines.push(L[3]+": "+v("email"));
+      if(v("users"))lines.push(L[4]+": "+v("users"));
+      if(v("message"))lines.push(L[5]+": "+v("message"));
+      window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener");
       document.getElementById("formNotice").style.display = "block";
-      document.getElementById("formNotice").scrollIntoView({behavior:"smooth",block:"center"});
     });
+    const agentOrder = ["General", "Reception", "Underwriting", "Sales", "Issuance", "Collections", "Portfolio", "Claims", "Compliance"];
+    const activity = {"General": {"icon": "<circle cx=\"12\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/><circle cx=\"19\" cy=\"19\" r=\"2.5\"/><path d=\"M12 7.5v4M12 11.5l-5.5 5.2M12 11.5l5.5 5.2\"/>", "items": [{"t": "08:02", "s": "done", "es": "Asignó 14 solicitudes nuevas a Recepción, Suscripción y Cobros.", "en": "Assigned 14 new requests to Intake, Underwriting, and Collections."}, {"t": "09:40", "s": "run", "es": "Da seguimiento a 3 casos sin respuesta de la aseguradora por más de 48 horas.", "en": "Following up on 3 cases with no insurer response for over 48 hours."}, {"t": "11:15", "s": "esc", "es": "Envió al titular una cotización con descuento fuera del límite aprobado.", "en": "Sent the principal a quote with a discount beyond the approved limit."}, {"t": "12:30", "s": "done", "es": "Preparó el resumen de mediodía para el equipo.", "en": "Prepared the midday summary for the team."}]}, "Reception": {"icon": "<path d=\"M3 13l3-8h12l3 8v6H3z\"/><path d=\"M3 13h5l1.5 3h5L16 13h5\"/>", "items": [{"t": "07:55", "s": "done", "es": "Registró una solicitud de seguro de vehículo recibida por WhatsApp y creó la ficha del cliente.", "en": "Logged a vehicle insurance request received via WhatsApp and created the client file."}, {"t": "08:20", "s": "done", "es": "Clasificó 6 correos: 3 cotizaciones, 2 reclamaciones y 1 pago.", "en": "Sorted 6 emails: 3 quotes, 2 claims, and 1 payment."}, {"t": "10:05", "s": "run", "es": "Espera la cédula y la matrícula para completar el expediente de un cliente nuevo.", "en": "Waiting for ID and vehicle registration to complete a new client file."}, {"t": "11:48", "s": "done", "es": "Agendó una llamada de seguimiento con un prospecto de póliza de salud.", "en": "Scheduled a follow-up call with a health policy prospect."}]}, "Underwriting": {"icon": "<rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4V3h6v1M9 12l2 2 4-4M9 17h6\"/>", "items": [{"t": "08:35", "s": "done", "es": "Armó el comparativo de 3 aseguradoras para un seguro de incendio y líneas aliadas.", "en": "Built a 3-insurer comparison for a fire and allied lines policy."}, {"t": "09:50", "s": "run", "es": "Revisa requisitos de una flotilla de 12 vehículos.", "en": "Reviewing requirements for a 12-vehicle fleet."}, {"t": "10:42", "s": "esc", "es": "Una suma asegurada supera el umbral de la correduría: pidió aprobación al titular.", "en": "A sum insured exceeds the brokerage threshold: requested principal approval."}, {"t": "12:10", "s": "done", "es": "Actualizó tasas y deducibles cargados por la correduría.", "en": "Updated rates and deductibles loaded by the brokerage."}]}, "Sales": {"icon": "<path d=\"M3 17l6-6 4 4 8-8\"/><path d=\"M15 7h6v6\"/>", "items": [{"t": "09:00", "s": "done", "es": "Envió 2 propuestas con la explicación de diferencias entre coberturas.", "en": "Sent 2 proposals explaining the differences between coverages."}, {"t": "10:30", "s": "run", "es": "Da seguimiento a 5 cotizaciones abiertas de esta semana.", "en": "Following up on 5 open quotes from this week."}, {"t": "11:20", "s": "done", "es": "Registró la aceptación de una póliza de vida y avisó a Emisión.", "en": "Recorded acceptance of a life policy and notified Issuance."}]}, "Issuance": {"icon": "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M9 14l2 2 4-4\"/>", "items": [{"t": "09:15", "s": "done", "es": "Preparó la solicitud de emisión de una póliza de vehículo y la envió a la aseguradora.", "en": "Prepared a vehicle policy issuance request and sent it to the insurer."}, {"t": "10:55", "s": "run", "es": "Verifica las condiciones particulares de una póliza de incendio contra la cotización aprobada.", "en": "Checking fire policy conditions against the approved quote."}, {"t": "11:40", "s": "done", "es": "Archivó 3 pólizas emitidas y 1 endoso en sus expedientes.", "en": "Filed 3 issued policies and 1 endorsement."}, {"t": "12:25", "s": "esc", "es": "Detectó una diferencia de prima con la cotización: pasó el caso al titular.", "en": "Found a premium difference from the quote: passed the case to the principal."}]}, "Collections": {"icon": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M3 10h18M7 15h3\"/>", "items": [{"t": "08:00", "s": "done", "es": "Envió 18 recordatorios de cuotas por vencer por correo y WhatsApp.", "en": "Sent 18 reminders of upcoming installments by email and WhatsApp."}, {"t": "09:25", "s": "done", "es": "Registró 4 comprobantes de pago y actualizó el balance de cada póliza.", "en": "Recorded 4 payment receipts and updated each policy balance."}, {"t": "11:05", "s": "run", "es": "Gestiona 6 cuotas con más de 30 días de atraso.", "en": "Handling 6 installments over 30 days overdue."}, {"t": "12:15", "s": "esc", "es": "Una póliza está por cancelarse por falta de pago: avisó al titular.", "en": "A policy is about to lapse for non-payment: alerted the principal."}]}, "Portfolio": {"icon": "<path d=\"M20 11a8 8 0 0 0-14.6-4.5L4 8\"/><path d=\"M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5L20 16\"/><path d=\"M20 20v-4h-4\"/>", "items": [{"t": "07:50", "s": "done", "es": "Identificó 22 pólizas que vencen en los próximos 45 días.", "en": "Identified 22 policies expiring in the next 45 days."}, {"t": "09:10", "s": "run", "es": "Prepara 8 propuestas de renovación con las condiciones actuales.", "en": "Preparing 8 renewal proposals with current terms."}, {"t": "10:35", "s": "esc", "es": "Marcó 2 clientes con riesgo de no renovar por aumento de prima.", "en": "Flagged 2 clients at risk of not renewing due to a premium increase."}, {"t": "12:00", "s": "done", "es": "Actualizó el reporte de retención de cartera del mes.", "en": "Updated the monthly portfolio retention report."}]}, "Claims": {"icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z\"/><path d=\"M12 8v5M12 16h.01\"/>", "items": [{"t": "08:45", "s": "done", "es": "Abrió el expediente de un siniestro de vehículo y envió la lista de requisitos.", "en": "Opened a vehicle claim file and sent the requirements list."}, {"t": "10:15", "s": "run", "es": "Espera el informe del ajustador para una reclamación de incendio.", "en": "Waiting for the adjuster report on a fire claim."}, {"t": "11:30", "s": "done", "es": "Informó al cliente el avance de su reclamación de salud.", "en": "Updated the client on their health claim progress."}]}, "Compliance": {"icon": "<path d=\"M12 4v16M7 20h10M5 7h14\"/><path d=\"M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z\"/>", "items": [{"t": "08:10", "s": "done", "es": "Completó la debida diligencia de 3 clientes nuevos.", "en": "Completed due diligence on 3 new clients."}, {"t": "09:55", "s": "run", "es": "Revisa documentos vencidos en 7 expedientes.", "en": "Reviewing expired documents in 7 client files."}, {"t": "11:00", "s": "esc", "es": "Una prima pagada en efectivo supera el umbral de reporte: pasó el caso al titular.", "en": "A cash premium payment exceeds the reporting threshold: passed to the principal."}, {"t": "12:40", "s": "done", "es": "Generó la bitácora diaria de aprobaciones.", "en": "Generated the daily approvals log."}]}};
+    function esc(t){const d=document.createElement("div");d.textContent=t;return d.innerHTML;}
+    let currentAgent = "all";
+    function agentName(k){return copy[current]["role"+k];}
+    function renderAgentTabs(){
+      const box=document.getElementById("agentTabs");
+      const keys=["all"].concat(agentOrder);
+      box.innerHTML=keys.map(function(k){
+        const sel=k===currentAgent;
+        const n=k==="all"?agentOrder.reduce(function(a,x){return a+activity[x].items.length;},0):activity[k].items.length;
+        const ic=k==="all"?'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>':'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">'+activity[k].icon+'</svg>';
+        return '<button type="button" role="tab" id="atab-'+k+'" aria-controls="agentPanel" aria-selected="'+sel+'" tabindex="'+(sel?0:-1)+'" data-agent="'+k+'">'+ic+'<span>'+esc(k==="all"?copy[current].activityAll:agentName(k))+'</span><span class="count">'+n+'</span></button>';
+      }).join("");
+      document.getElementById("agentPanel").setAttribute("aria-labelledby","atab-"+currentAgent);
+    }
+    function renderAgentPanel(){
+      const c=copy[current];
+      let items=[];
+      if(currentAgent==="all"){agentOrder.forEach(function(k){activity[k].items.forEach(function(i){items.push(Object.assign({who:k},i));});});items.sort(function(a,b){return a.t<b.t?1:-1;});}
+      else{items=activity[currentAgent].items.map(function(i){return Object.assign({who:currentAgent},i);}).slice().reverse();}
+      const count=function(st){return items.filter(function(i){return i.s===st;}).length;};
+      const chip={done:c.chipDone,run:c.chipRun,esc:c.chipEsc};
+      const title=currentAgent==="all"?c.activityAll:agentName(currentAgent);
+      document.getElementById("agentPanel").innerHTML=
+        '<div class="panel-head"><div><h3>'+esc(title)+'</h3><p>'+esc(c.activityTitle)+'</p></div><span class="live">'+esc(c.live)+'</span></div>'+
+        '<div class="stats"><div class="stat"><b>'+count("done")+'</b><span>'+esc(c.statDone)+'</span></div><div class="stat"><b>'+count("run")+'</b><span>'+esc(c.statRun)+'</span></div><div class="stat"><b>'+count("esc")+'</b><span>'+esc(c.statEsc)+'</span></div></div>'+
+        '<ul class="feed">'+items.slice(0,10).map(function(i){return '<li><time>'+i.t+'</time><div>'+(currentAgent==="all"?'<span class="who">'+esc(agentName(i.who))+'</span>':'')+'<span class="what">'+esc(i[current])+'</span></div><span class="chip '+i.s+'">'+esc(chip[i.s])+'</span></li>';}).join("")+'</ul>'+
+        '<p class="sample-note">'+esc(c.activitySample)+'</p>';
+    }
+    function renderActivity(){renderAgentTabs();renderAgentPanel();}
+    document.getElementById("agentTabs").addEventListener("click",function(e){const b=e.target.closest("button[data-agent]");if(!b)return;currentAgent=b.dataset.agent;renderActivity();document.getElementById("atab-"+currentAgent).focus();});
+    document.getElementById("agentTabs").addEventListener("keydown",function(e){
+      const keys=["all"].concat(agentOrder);let i=keys.indexOf(currentAgent);
+      if(["ArrowDown","ArrowRight"].includes(e.key))i=(i+1)%keys.length;else if(["ArrowUp","ArrowLeft"].includes(e.key))i=(i-1+keys.length)%keys.length;else if(e.key==="Home")i=0;else if(e.key==="End")i=keys.length-1;else return;
+      e.preventDefault();currentAgent=keys[i];renderActivity();document.getElementById("atab-"+currentAgent).focus();
+    });
+    function showView(v){
+      const team=v!=="activity";
+      document.getElementById("tab-team").setAttribute("aria-selected",team);document.getElementById("tab-team").tabIndex=team?0:-1;
+      document.getElementById("tab-activity").setAttribute("aria-selected",!team);document.getElementById("tab-activity").tabIndex=team?-1:0;
+      document.getElementById("view-team").hidden=!team;document.getElementById("actividades").hidden=team;
+    }
+    document.getElementById("tab-team").addEventListener("click",function(){showView("team");});
+    document.getElementById("tab-activity").addEventListener("click",function(){showView("activity");});
+    document.querySelector(".view-tabs").addEventListener("keydown",function(e){if(!["ArrowLeft","ArrowRight"].includes(e.key))return;const toAct=document.getElementById("tab-team").getAttribute("aria-selected")==="true";showView(toAct?"activity":"team");document.getElementById(toAct?"tab-activity":"tab-team").focus();});
+    function openActivityFromHash(){if(location.hash==="#actividades"){showView("activity");document.getElementById("agentes").scrollIntoView();}}
+    document.querySelectorAll("[data-open-view]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();showView("activity");document.getElementById("agentes").scrollIntoView({behavior:"smooth"});history.replaceState(null,"","#actividades");closeMenu();});});
+    window.addEventListener("hashchange",openActivityFromHash);
+    const menuToggle=document.getElementById("menuToggle"),mobileMenu=document.getElementById("mobileMenu");
+    function closeMenu(){mobileMenu.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");}
+    menuToggle.addEventListener("click",function(){const open=!mobileMenu.classList.contains("open");mobileMenu.classList.toggle("open",open);menuToggle.setAttribute("aria-expanded",String(open));});
+    mobileMenu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu);});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape")closeMenu();});
+
     document.getElementById("year").textContent = new Date().getFullYear();
+    const urlLang = new URLSearchParams(location.search).get("lang");
     const saved = localStorage.getItem("ia-consultores-lang");
-    setLanguage(saved === "en" ? "en" : "es");
+    setLanguage(urlLang === "en" || urlLang === "es" ? urlLang : (saved === "en" ? "en" : "es"));
+    openActivityFromHash();
   </script>
 </body>
 </html>

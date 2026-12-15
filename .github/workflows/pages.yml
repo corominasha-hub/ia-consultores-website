@@ -25,7 +25,7 @@ jobs:
       - name: Preparar archivos del sitio
         run: |
           mkdir -p _site
-          cp index.html legal.html .nojekyll _site/
+          cp index.html legal.html robots.txt sitemap.xml .nojekyll _site/
           cp -r assets _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
