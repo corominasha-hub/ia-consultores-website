@@ -23,7 +23,9 @@ Sitio bilingüe de presentación para la futura plataforma SaaS de gestión de s
 
 - index.html: página principal con selector español/inglés.
 - legal.html: borradores bilingües de privacidad, confidencialidad y términos.
-- assets/logo.png: logotipo recortado y optimizado.
+- assets/logo.svg, logo-claro.svg, icono.svg: logotipo (concepto Emblema Camino); logo.png es su versión raster.
+- assets/hector-corominas.jpg: foto del fundador.
+- assets/capturas/: capturas del panel de demostración.
 - assets/favicon.png, assets/icon-180.png: íconos del sitio.
 - assets/og-image.png: imagen de vista previa al compartir (1200×630).
 - robots.txt, sitemap.xml: indexación.
